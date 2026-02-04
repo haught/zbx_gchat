@@ -231,7 +231,7 @@ zabbix_export:
                 else {
                     facts.push({
                         keyValue: {
-                            topLabel: 'Revovery time',
+                            topLabel: 'Recovery time',
                             content: params.event_recovery_time + ' ' + params.event_recovery_date
                         }
                     });
